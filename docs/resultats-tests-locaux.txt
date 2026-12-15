@@ -1,0 +1,10 @@
+PASS - Calcul exact
+PASS - Montant maximum
+PASS - Validation avant transaction
+PASS - Commande et commit
+PASS - Stock insuffisant
+PASS - Produit absent
+PASS - Rollback erreur SQL
+PASS - Rollback stock
+PASS - Catalogue et recherche
+9 tests PASS (DAO/connexion simul?s, aucun MySQL r?el)

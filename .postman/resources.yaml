@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: b28c51f3-a24f-4b21-8373-ef8e91a1e754
+
+localResources:
+  collections:
+    - ../tests/UniShop-REST.postman_collection.json
